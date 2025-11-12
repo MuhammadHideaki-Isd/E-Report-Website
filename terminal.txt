@@ -1,0 +1,21 @@
+npx tailwindcss -i ./src/input.css -o ./src/output.css --watch
+
+Website E-report
+ketentuan:
+1. menggunakan local storage sebagai database
+2. Tema warna dominasi putih dan merah, Tema nya Internet Provider (terinspirasi dari Telkomsel)
+3. ada login, registrasi, dashboard, mungkin ada ide tambahan ketika tahap pengembangan nanti
+4. Website benar-benar bisa digunakan di sisi client side
+5. sistem penyimpanan akun maupun data menggunakan local storage (experimental)
+6. Wajib responsive di setiap platform
+
+Pseudo code secara keseluruhan
+1. Tampilan pertama login section jika akun sudah ada.
+2. jika tidak memiliki akun maka ada opsi registrasi dan penyimpanan akun.
+3. registrasi akun memiliki 2 opsi Teknisi atau Customer.
+4.ketika sudah masuk dashboard dibagi menjadi 2 cabang.
+5, jika kamu adalah customer akan tampil dashboard:
+6. daftar internet yang dipakai, pembelian bulan ini, pembayaran, dan wishlist paket (internet).
+7. jika kamu adalah seorang teknisi akan tampil dashboard:
+8. daftar problem para customer, pemasangan router, dan lain lain yang berkaitan.
+
